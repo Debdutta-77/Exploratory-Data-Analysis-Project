@@ -2,7 +2,7 @@
 
 **Retail Sales Performance Evaluation -**  Top-line revenue growth can often obscure underlying margin decay. The goal of this analysis is to transition from basic descriptive metrics to actionable unit economics and risk identification.
 
-**Project** - 
+**Project** - https://github.com/Debdutta-77/Exploratory-Data-Analysis-Project/blob/main/Retail_sales_performance_evaluation.ipynb
 
 **Tech Stack:** Python (Pandas, NumPy, Matplotlib, Seaborn), Statistical EDA, RFM Customer Segmentation
 
